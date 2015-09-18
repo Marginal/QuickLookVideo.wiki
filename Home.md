@@ -7,9 +7,5 @@ QuickLook and Spotlight on OSX 10.9 and later understand a limited number of med
 
 ![Finder screenshot](https://github.com/Marginal/QLVideo/raw/master/img/finder.jpeg) &nbsp; ![Get Info](https://github.com/Marginal/QLVideo/raw/master/img/info.jpeg)
 
-Installation
-------------
-* Download the `.pkg` file of the [latest release](https://github.com/Marginal/QLVideo/releases/latest).
-* Double-click on it.
-* The Installer app will walk you through the installation process.
-
+[Get Started!](Getting Started)
+-------
