@@ -1,6 +1,6 @@
 Installation
 ------------
-* Download the [latest release](https://github.com/Marginal/QLVideo/releases/download/rel-184/QLVideo_184.pkg).
+* Download the [latest release](https://github.com/Marginal/QLVideo/releases/download/rel-184/QLVideo_186.pkg).
 * Double-click on it.
 * The Installer app will walk you through the installation process.
 * To see thumbnails of video files you may need to relaunch Finder (ctrl-⌥-click on the Finder icon in the Dock and choose Relaunch) or log out and back in again.
@@ -13,6 +13,6 @@ Alternatively, if you have [Homebrew](http://brew.sh/) installed, you can instal
 Limitations
 -----------
 * QuickLook struggles with `.mp4` files. In particular, QuickLook on recent versions of OSX cannot preview a `.mp4` file containing H.265-encoded video. Rename your `.mp4` files as `.m4v`, or use another container for H.265 content - e.g. [Matroska](http://www.matroska.org/).
-* The QuickLook "Preview" function displays a static snapshot of "non-native" video files. You'll need a media player app (e.g. [VLC](http://www.videolan.org/vlc/) or [MPlayerX](http://mplayerx.org/)) to play "non-native" files.
+* The QuickLook "Preview" function displays one or more static snapshots of "non-native" video files. You'll need a media player app (e.g. [VLC](http://www.videolan.org/vlc/) or [MPlayerX](http://mplayerx.org/)) to play these files.
 * Interlaced content is sometimes not de-interlaced in QuickLook thumbnails and previews.
 * Requires OSX 10.9 or later. Use [Perian](http://github.com/MaddTheSane/perian) for equivalent functionality under 10.8 and earlier.
