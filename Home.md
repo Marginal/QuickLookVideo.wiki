@@ -7,5 +7,5 @@ QuickLook and Spotlight on macOS 10.9 and later understand a limited number of m
 
 ![Finder screenshot](https://github.com/Marginal/QLVideo/raw/master/img/finder.jpeg) &nbsp; ![Get Info](https://github.com/Marginal/QLVideo/raw/master/img/info.jpeg) ![Preview](https://github.com/Marginal/QLVideo/raw/master/img/preview.jpeg)
 
-[Get Started!](Getting Started)
+[Get Started!](https://github.com/Marginal/QLVideo/wiki/Getting-Started)
 -------
