@@ -1,6 +1,6 @@
 Installation
 ------------
-* Download the [latest release](https://github.com/Marginal/QLVideo/releases/download/rel-187/QLVideo_187.pkg).
+* Download the [latest release](https://github.com/Marginal/QLVideo/releases/download/rel-188/QLVideo_188.pkg).
 * Double-click on it.
 * The Installer app will walk you through the installation process.
 * To see thumbnails of video files you may need to relaunch Finder (ctrl-⌥-click on the Finder icon in the Dock and choose Relaunch) or log out and back in again.
