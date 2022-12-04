@@ -6,9 +6,10 @@ Installation
 * To see thumbnails of video files you may need to relaunch Finder (ctrl-⌥-click on the Finder icon in the Dock and choose Relaunch) or log out and back in again.
 * You may experience high CPU and disk usage for a few minutes after installation while Spotlight re-indexes all of your "non-native" audio and video files.
 
-Alternatively, if you have [Homebrew](http://brew.sh/) installed, you can install using Homebrew [Cask](http://caskroom.io/):
-
-    brew install --cask qlvideo
+Alternatively, if you have [Homebrew](http://brew.sh/) installed, you can install with:
+   ```
+   brew install --cask qlvideo
+   ```
 
 Limitations
 -----------
