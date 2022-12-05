@@ -2,8 +2,8 @@ If you'd like to translate QuickLook Video into your language or correct an exis
 
 Thanks to:
 * [caly8464](https://github.com/caly8464) for Catalan
-* [ondrejfuhrer](https://github.com/ondrejfuhrer) for Czech
 * [zmwangx](https://github.com/zmwangx) and [wongzigii](https://github.com/wongzigii) for Chinese (Simplified)
+* [ondrejfuhrer](https://github.com/ondrejfuhrer) for Czech
 * [ghost](https://github.com/ghost) for Dutch and German
 * [ScapO](https://github.com/ScapO) for French and Italian
 * [vgerak](https://github.com/vgerak) for Greek
