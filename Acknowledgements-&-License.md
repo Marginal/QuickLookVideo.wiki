@@ -1,8 +1,8 @@
 Acknowledgements
 ----------------
-Uses the [FFmpeg](https://www.ffmpeg.org/about.html) libraries.
-
-Packaged using [Packages](http://s.sudre.free.fr/Software/Packages/about.html).
+* Uses the [FFmpeg](https://www.ffmpeg.org/about.html) libraries.
+* Uses [OneSky](http://www.oneskyapp.com/) for [translation management](https://marginal.oneskyapp.com/collaboration/project/188351).
+* Packaged using [dmgbuild](https://pypi.org/project/dmgbuild/).
 
 License
 -------
