@@ -5,5 +5,5 @@ Contents
 * [[Getting Started]]
 * [[Uninstall]]
 * [[Troubleshooting]]
-* [[Translation]]
+* [[Translations]]
 * [Acknowledgements & License](Acknowledgements-&-License)
