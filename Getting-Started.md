@@ -14,7 +14,7 @@ Alternatively, if you have [Homebrew](http://brew.sh/) installed:
 
 Usage
 -----
-You don't need to keep the app open - you just need to run it once to make macOS notice its QuickLook and Spotlight plugins.
+You don't need to keep the app open - you just need to run it once to make macOS notice the app's QuickLook and Spotlight plugins.
 * To see thumbnails of video files you will likely need to press the **Refresh** button. This tells QuickLook to clear its thumbnail cache and then restarts Finder to make it refresh *its* thumbnail cache. Alternatively you can relaunch Finder (hold ⌥/option, right-click on the Finder icon in the Dock and choose **Relaunch**) or log out and back in again.
 * You can adjust the **Snapshot** setting to change the approximate moment in the video at which a snapshot is taken for the thumbnail image. Irrespective of this setting, the snapshot will never be taken more than half way through the video. Press the **Refresh** button to generate thumbnails with the new setting.
 * You may experience high CPU and disk usage for a few minutes after installation while Spotlight re-indexes all of your "non-native" audio and video files.
