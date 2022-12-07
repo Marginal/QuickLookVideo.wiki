@@ -1,13 +1,26 @@
-First, please check that you're running the [latest version](https://github.com/Marginal/QLVideo/releases/latest), log out of macOS and back in again and see if the problem remains.
+Troubleshooting
+---------------
+* First, please check that you're running the [latest version](https://github.com/Marginal/QLVideo/releases/latest), log out of macOS and back in again and see if the problem remains.
+* Check that you don't have other copies or versions of QuickLook Video lying around which might confuse QuickLook and/or Spotlight. The QuickLook Video app offers to delete any version 1.x plugins that it finds, but you can delete them manually by copying the following, pasting in the Terminal app, and pressing Enter:
+  ```
+  rm -rf ~/Library/Application\ Support/QLVideo ~/Library/QuickLook/Video.qlgenerator ~/Library/Spotlight/Video.mdimporter; sudo rm -rf /Library/Application\ Support/QLVideo /Library/QuickLook/Video.qlgenerator /Library/Spotlight/Video.mdimporter
+  ```
 
-Under **System Settings** → **Privacy & Security** (scroll to the bottom) → **Extensions** → **Quick Look** ensure that **QLVideo thumbnails** is checked.
+Finder doesn't show thumbnails for "non-native" video files
+-----------------------------------------------------------
+* Under **System Settings** → **Privacy & Security** (scroll to the bottom) → **Extensions** → **Quick Look** ensure that **QuickLook Video thumbnails** is checked. Try unchecking and checking this setting.
+* Run the QuickLook Video app and press **Refresh**. This tells QuickLook to clear its thumbnail cache and then restarts Finder to make it refresh *its* thumbnail cache.
 
-To report a bug:
-* Open a [New issue](https://github.com/Marginal/QLVideo/issues/new) and describe the problem.
-* To help diagnose the problem please run the Terminal app (found in Applications → Utilities) and type:
-   ```
-   qlmanage -m
-   qlmanage -p -d1 /path/of/some/video/file
-   ```
-  but substitute the *path of some video file* by dragging a video file from the Finder and dropping it on the Terminal window.
-* In the Terminal app choose `Edit` → `Select All` then `Edit` → `Copy` and `Paste` the results in the "New issue".
+Finder doesn't show metadata for "non-native" video files
+---------------------------------------------------------
+* Spotlight can be slow to notice new indexers. You can check whether Spotlight has found the plugin supplied by this app by typing `mdimport -L` in the Terminal and checking whether `"/Applications/QuickLook Video.app/Contents/Library/Spotlight/Video.mdimporter"` is listed. If it isn't listed, then check whether you have any other copies of the QuickLook Video app lying around (Spotlight doesn't like multiple copies). You may have to log out and back in again.
+* If you see a message in the QuickLook Video app about high CPU and disk usage then Spotlight has found the plugin and the app has asked it to re-index video files. If Spotlight has found the plugin you can force it to re-index video files by copying the following, pasting in the Terminal app, and pressing Enter:
+  ```
+  mdimport -r "/Applications/QuickLook Video.app/Contents/Library/Spotlight/Video.mdimporter"
+  ```
+
+To report an issue
+------------------
+* From the QuickLook Video app's **Help** menu, choose **Report an Issue**.
+* Drop any problematic file and press **Send**.
+* Give the new Issue a title, describe the problem and press **Submit new issue**.
