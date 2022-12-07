@@ -23,6 +23,11 @@ Finder doesn't show metadata for "non-native" video files
     ```
   * Alternatively, you can force Spotlight to re-index all the files in a folder with `mdimport -i /path/to/folder`
 
+Can't delete a file on an external volume, and/or can't unmount the volume
+--------------------------------------------------------------------------
+* You can't delete a file while QuickLook is thumbnailng or Spotlight is re-indexing it. And you can't Unmount a volume while QuickLook is thumbnailng or Spotlight is re-indexing files on it.
+  Unfortunately you'll have to be patient until QuickLook and Spotlight settle down.
+
 To report an issue
 ------------------
 * From the QuickLook Video app's **Help** menu, choose **Report an Issue**.
