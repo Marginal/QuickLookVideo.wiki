@@ -1,5 +1,5 @@
-Uninstalling version 2.xx
--------------------------
+Uninstalling
+------------
 Drag the **QuickLook Video** app to the Trash.
 
 Alternatively, if you installed using [Homebrew](http://brew.sh/), uninstall with:
@@ -7,8 +7,8 @@ Alternatively, if you installed using [Homebrew](http://brew.sh/), uninstall wit
    brew remove --cask qlvideo
    ```
 
-Uninstalling version v1.xx
---------------------------
+Uninstalling version < 1.99
+---------------------------
 Older versions of QuickLook Video were installed and uninstalled in a different way. To uninstall, copy the following and paste into the Terminal app, press Enter, and enter your password:
 ```
 rm -rf ~/Library/Application\ Support/QLVideo ~/Library/QuickLook/Video.qlgenerator ~/Library/Spotlight/Video.mdimporter
