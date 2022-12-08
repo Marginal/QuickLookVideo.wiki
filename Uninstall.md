@@ -7,7 +7,7 @@ Alternatively, if you installed using [Homebrew](http://brew.sh/), uninstall wit
    brew remove --cask qlvideo
    ```
 
-Uninstalling version < 1.99
+Uninstalling versions < 1.99
 ---------------------------
 Older versions of QuickLook Video were installed and uninstalled in a different way. To uninstall, copy the following and paste into the Terminal app, press Enter, and enter your password:
 ```
