@@ -23,6 +23,10 @@ Finder doesn't show metadata for "non-native" video files
     ```
   * Alternatively, you can force Spotlight to re-index all the files in a folder with `mdimport -i /path/to/folder`
 
+"QuickLook Video requires a late-2013 Mac or newer, with AVX2 support"
+----------------------------------------------------------------------
+* Recent versions require macOS 10.13 "High Sierra" or later on a late-2013 or newer Mac. The last version to support hardware older than this is [Release 1.99](https://github.com/Marginal/QLVideo/releases/tag/rel-199).
+
 Can't delete a file on an external volume, and/or can't unmount the volume
 --------------------------------------------------------------------------
 * You can't delete a file while QuickLook is thumbnailng or Spotlight is re-indexing it. And you can't Unmount a volume while QuickLook is thumbnailng or Spotlight is re-indexing files on it.
