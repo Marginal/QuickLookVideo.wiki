@@ -14,6 +14,8 @@ Finder doesn't show thumbnails for "non-native" video files
 
 Finder doesn't show metadata for "non-native" video files
 ---------------------------------------------------------
+* If the problematic files reside on an external or remote volume check that you have write access to the volume - see [Change permissions for files, folders or disks on Mac](https://support.apple.com/guide/mac-help/mchlp1203/mac). Once you've granted yourself write access, you'll need to force Spotlight to re-index the files as described below.
+* Ensure that you haven't disabled Spotlight indexing using any of the methods discussed [here](https://superuser.com/questions/89556/how-to-disable-creating-spotlight-v100-and-trash-folders-on-external-drive).
 * Spotlight can be slow to notice new plugins. You can check whether Spotlight has found the plugin supplied by this app by typing `mdimport -L` in the Terminal and checking whether `"/Applications/QuickLook Video.app/Contents/Library/Spotlight/Video.mdimporter"` is listed. If it isn't listed, then check whether you have any other copies of the QuickLook Video app lying around (Spotlight doesn't like multiple copies). You may have to log out and back in again.
 * If you see a message in the QuickLook Video app about high CPU and disk usage then Spotlight has found the plugin and the app has asked it to re-index video files. Re-indexing happens in the background so it may take a few minutes before you can see the metadata in Finder.
 * Once Spotlight has found the plugin:
