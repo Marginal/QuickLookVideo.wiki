@@ -7,10 +7,14 @@ Troubleshooting
   sudo rm -rf /Library/Application\ Support/QLVideo /Library/QuickLook/Video.qlgenerator /Library/Spotlight/Video.mdimporter
   ```
 
-Finder doesn't show thumbnails for "non-native" video files
------------------------------------------------------------
-* Under **System Settings** → **Privacy & Security** (scroll to the bottom) → **Extensions** → **Quick Look** ensure that **QuickLook Video thumbnails** is checked. Try unchecking and checking this setting.
+Finder doesn't show thumbnails and/or previews for any "non-native" video files
+-------------------------------------------------------------------------------
+* Under **System Settings** → **General** → **Login Items & Extensions** (scroll to the bottom) → **Extensions** → **Quick Look** → **ⓘ** → **QuickLook Video** ensure that **Video previews** and **Video thumbnails** are checked. Try unchecking and checking this setting. (Note that this setting is under **System Settings** → **Privacy & Security** (scroll to the bottom) → **Extensions** → **Quick Look** on older versions of macOS).
 * Run the QuickLook Video app and press **Refresh**. This tells QuickLook to clear its thumbnail cache and then restarts Finder to make it refresh *its* thumbnail cache.
+
+Finder doesn't show previews for some "native" video files
+----------------------------------------------------------
+* Unfortunately macOS doesn't allow this app to handle displaying previews of the following "native" file types: `.avi`, `.dv`, `.m4v`, `.mov`, `.mp2`, `.mp4`, `.mts`, `.ts`, `.vob`. This may be fixed in a future release.
 
 Finder doesn't show metadata for "non-native" video files
 ---------------------------------------------------------
