@@ -9,7 +9,7 @@ Troubleshooting
 
 Finder doesn't show thumbnails and/or previews for any "non-native" video files
 -------------------------------------------------------------------------------
-* Under **System Settings** → **General** → **Login Items & Extensions** (scroll to the bottom) → **Extensions** → **Quick Look** → **ⓘ** → **QuickLook Video** ensure that **Video previews** and **Video thumbnails** are checked. Try unchecking and checking this setting. (Note that this setting is under **System Settings** → **Privacy & Security** (scroll to the bottom) → **Extensions** → **Quick Look** on older versions of macOS).
+* Under **System Settings** → **General** → **Login Items & Extensions** (scroll to the bottom) → **Extensions** → **Quick Look** → **ⓘ** → **QuickLook Video** ensure that **Video previews** and **Video thumbnails** are checked. Try unchecking and checking these settings. (Note that these settings are under **System Settings** → **Privacy & Security** (scroll to the bottom) → **Extensions** → **Quick Look** on older versions of macOS).
 * Run the QuickLook Video app and press **Refresh**. This tells QuickLook to clear its thumbnail cache and then restarts Finder to make it refresh *its* thumbnail cache.
 
 Finder doesn't show previews for some "native" video files
