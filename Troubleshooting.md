@@ -27,7 +27,7 @@ Finder doesn't show metadata for "non-native" video files
 
 "QuickLook Video requires a late-2013 Mac or newer, with AVX2 support"
 ----------------------------------------------------------------------
-* Recent versions require macOS 10.13 "High Sierra" or later on a late-2013 or newer Mac. The last version to support hardware older than this is [Release 1.991](https://github.com/Marginal/QLVideo/releases/tag/rel-1991).
+* Recent versions require macOS 12 "Monterey" or later on a late-2013 or newer Mac. The last version to support hardware older than this is [Release 1.991](https://github.com/Marginal/QLVideo/releases/tag/rel-1991).
 
 Can't delete a file on an external volume, and/or can't unmount the volume
 --------------------------------------------------------------------------
