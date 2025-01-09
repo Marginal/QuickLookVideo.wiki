@@ -53,11 +53,11 @@ This happens when Finder can't store its thumbnail cache on the drive. Which can
   Both will show `1` if you've disabled the `.DS_Store` files, and `0` or `The domain/default pair ... does not exist` if you haven't.
   You can re-enable the `.DS_Store` files with:
   ```
-  defaults write com.apple.desktopservices DSDontWriteUSBStores -bool TRUE
+  defaults write com.apple.desktopservices DSDontWriteUSBStores -bool FALSE
   ```
   or
   ```
-  defaults read com.apple.desktopservices DSDontWriteNetworkStores -bool TRUE
+  defaults read com.apple.desktopservices DSDontWriteNetworkStores -bool FALSE
   ```
 
 To report an issue
