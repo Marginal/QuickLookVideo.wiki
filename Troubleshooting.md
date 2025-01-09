@@ -41,7 +41,7 @@ Can't delete a file on an external volume, and/or can't unmount the volume
 Thumbnails on an external volume are regenerated every time I attach to the volume
 ----------------------------------------------------------------------------------
 This happens when Finder can't store its thumbnail cache on the drive. Which can happen for several reasons:
-* The external volume is formatted as "MS-DOS (FAT)" or "ExFAT". Please reformat your external volume as "Apple File System (APFS)" or "Mac OS Extended" if possible (which will generally give you better performance under macOS in general).
+* The external volume is formatted as "MS-DOS (FAT)" or "ExFAT". Please reformat your external volume as "Apple File System (APFS)" or "Mac OS Extended" if possible (which will give you better performance under macOS in general).
 * You have told Finder not to save the `.DS_Store` files that it uses to cache thumbnails. You can check this using the Terminal app:
   ```
   defaults read com.apple.desktopservices DSDontWriteUSBStores
