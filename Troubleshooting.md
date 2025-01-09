@@ -12,8 +12,8 @@ Finder doesn't show thumbnails and/or previews for any "non-native" video files
 * Under **System Settings** → **General** → **Login Items & Extensions** (scroll to the bottom) → **Extensions** → **Quick Look** → **ⓘ** → **QuickLook Video** ensure that **Video previews** and **Video thumbnails** are checked. Try unchecking and checking these settings. (Note that these settings are under **System Settings** → **Privacy & Security** (scroll to the bottom) → **Extensions** → **Quick Look** on older versions of macOS).
 * Run the QuickLook Video app and press **Refresh**. This tells QuickLook to clear its thumbnail cache and then restarts Finder to make it refresh *its* thumbnail cache.
 
-Finder doesn't show previews for some "native" video files
-----------------------------------------------------------
+QuickLook doesn't show previews for some "native" video files
+-------------------------------------------------------------
 * Unfortunately macOS doesn't allow this app to handle displaying previews of the following "native" file types: `.avi`, `.dv`, `.m4v`, `.mov`, `.mp2`, `.mp4`, `.mts`, `.ts`, `.vob`. This may be fixed in a future release.
 
 Finder doesn't show metadata for "non-native" video files
@@ -37,6 +37,28 @@ Can't delete a file on an external volume, and/or can't unmount the volume
 --------------------------------------------------------------------------
 * You can't delete a file while QuickLook is thumbnailng or Spotlight is re-indexing it. And you can't Unmount a volume while QuickLook is thumbnailng or Spotlight is re-indexing files on it.
   Unfortunately you'll have to be patient until QuickLook and Spotlight settle down.
+
+Thumbnails on an external volume are regenerated every time I attach to the volume
+----------------------------------------------------------------------------------
+This happens when Finder can't store its thumbnail cache on the drive. Which can happen for several reasons:
+* The external volume is formatted as "MS-DOS (FAT)" or "ExFAT". Please reformat your external volume as "Apple File System (APFS)" or "Mac OS Extended" if possible (which will generally give you better performance under macOS in general).
+* You have told Finder not to save the `.DS_Store` files that it uses to cache thumbnails. You can check this using the Terminal app:
+  ```
+  defaults read com.apple.desktopservices DSDontWriteUSBStores
+  ```
+  or
+  ```
+  defaults read com.apple.desktopservices DSDontWriteNetworkStores
+  ```
+  Both will show `1` if you've disabled the `.DS_Store` files, and 0 or `The domain/default pair ... does not exist` if you haven't.
+  You can re-enable the `.DS_Store` files with:
+  ```
+  defaults write com.apple.desktopservices DSDontWriteUSBStores -bool TRUE
+  ```
+  or
+  ```
+  defaults read com.apple.desktopservices DSDontWriteNetworkStores -bool TRUE
+  ```
 
 To report an issue
 ------------------
