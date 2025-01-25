@@ -55,6 +55,10 @@ This happens when Finder can't store its thumbnail cache on the drive. Which can
   defaults read com.apple.desktopservices DSDontWriteNetworkStores -bool FALSE
   ```
 
+**File** → **Cover Art** doesn't let me add / replace / remove cover art, or the resulting file is not playable
+---------------------------------------------------------------------------------------------------------------
+- You may have better results with a specialised editing tool such as [Subler](https://subler.org) for MP4/M4V files, or [MKVToolNix](https://mkvtoolnix.download/downloads.html#macosx) for MKV/WEBM files.
+
 To report an issue
 ------------------
 * From the QuickLook Video app's **Help** menu, choose **Report an Issue**.
