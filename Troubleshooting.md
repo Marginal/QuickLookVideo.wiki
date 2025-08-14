@@ -4,6 +4,7 @@ Troubleshooting
 
 Finder doesn't show thumbnails and/or previews for any "non-native" video files
 -------------------------------------------------------------------------------
+* Run the QuickLook Video app. This reminds Finder, QuickLook and Spotlight that the app and its extensions exist in case it's forgotten.
 * Under **System Settings** → **General** → **Login Items & Extensions** (scroll to the bottom) → **Extensions** → **Quick Look** → **ⓘ** → **QuickLook Video** ensure that **Video previews** and **Video thumbnails** are checked. Try unchecking and checking these settings. (Note that these settings are under **System Settings** → **Privacy & Security** (scroll to the bottom) → **Extensions** → **Quick Look** on older versions of macOS).
 * Run the QuickLook Video app and press **Refresh**. This tells QuickLook to clear its thumbnail cache and then restarts Finder to make it refresh *its* thumbnail cache.
 
@@ -30,7 +31,7 @@ Finder doesn't show metadata for "non-native" video files
 
 Can't delete a file on an external volume, and/or can't unmount the volume
 --------------------------------------------------------------------------
-* You can't delete a file while QuickLook is thumbnailng or Spotlight is re-indexing it. And you can't Unmount a volume while QuickLook is thumbnailng or Spotlight is re-indexing files on it.
+* You can't delete a file while QuickLook is thumbnailing or Spotlight is re-indexing it. And you can't Unmount a volume while QuickLook is thumbnailing or Spotlight is re-indexing files on it.
   Unfortunately you'll have to be patient until QuickLook and Spotlight settle down.
 
 Thumbnails on an external volume are regenerated every time I attach to the volume
