@@ -1,5 +1,3 @@
-If you'd like to translate QuickLook Video into your language or correct an existing translation, please sign up to the [OneSky project](https://marginal.oneskyapp.com/collaboration/project/188351) and start editing.
-
 Thanks to:
 * [caly8464](https://github.com/caly8464) for Catalan
 * [zmwangx](https://github.com/zmwangx) and [wongzigii](https://github.com/wongzigii) for Chinese (Simplified)

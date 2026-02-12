@@ -1,24 +1,26 @@
 Troubleshooting
 ---------------
-* First, please check that you're running the [latest version](https://github.com/Marginal/QLVideo/releases/latest), log out of macOS and back in again and see if the problem remains.
+* First, please check that you're running the [latest version](https://github.com/Marginal/QLVideo/releases/latest) for your version of macOS, log out of macOS and back in again and see if the problem remains.
 
 Finder doesn't show thumbnails and/or previews for any "non-native" video files
 -------------------------------------------------------------------------------
-* Run the QuickLook Video app. This reminds Finder, QuickLook and Spotlight that the app and its extensions exist in case they have forgotten.
-* Under **System Settings** → **General** → **Login Items & Extensions** (scroll to the bottom) → **Extensions** → **Quick Look** → **ⓘ** → **QuickLook Video** ensure that **Video previews** and **Video thumbnails** are checked. Try unchecking and checking these settings.
-
-  (Note that these settings are under **System Settings** → **Privacy & Security** (scroll to the bottom) → **Extensions** → **Quick Look** on older versions of macOS).
+* Re-run the QuickLook Video app. This reminds Finder, QuickLook and Spotlight that the app and its extensions exist in case they have forgotten.
+* Under **System Settings** → **General** → **Login Items & Extensions** scroll to near the bottom and you should find **QuickLook Video** listed twice. Press the **ⓘ** button next to each in turn and try unchecking and checking these settings: <img src="https://github.com/Marginal/QLVideo/raw/master/img/prefs-media.jpeg" alt="Media extensions" width="470"/>
+* Note: On older versions of macOS the settings are **Video previews** and **Video thumbnails** under **System Settings** → **Privacy & Security** (scroll to the bottom) → **Extensions** → **Quick Look**.
 * In the QuickLook Video app press **Refresh**. This tells QuickLook to clear its thumbnail cache and then restarts Finder to make it refresh *its* thumbnail cache.
 
 QuickLook doesn't show previews for some "native" video files
 -------------------------------------------------------------
-* Unfortunately macOS doesn't allow this app to handle displaying previews of the following "native" file types: `.avi`, `.dv`, `.m4v`, `.mov`, `.mp2`, `.mp4`, `.mts`, `.ts`, `.vob`. This may be fixed in a future release.
+* Unfortunately macOS doesn't allow this app to handle displaying previews of the following "native" file types: `.avi`, `.dv`, `.m4v`, `.mov`, `.mp2`, `.mp4`, `.mts`, `.ts`, `.vob`.
 
 Finder doesn't show metadata for "non-native" video files
 ---------------------------------------------------------
 * If the problematic files reside on an external or remote volume check that you have write access to the volume - see [Change permissions for files, folders or disks on Mac](https://support.apple.com/guide/mac-help/mchlp1203/mac). Once you've granted yourself write access, you'll need to force Spotlight to re-index the files as described below.
 * Ensure that you haven't disabled Spotlight indexing using any of the methods discussed [here](https://superuser.com/questions/89556/how-to-disable-creating-spotlight-v100-and-trash-folders-on-external-drive).
-* Spotlight can be slow to notice new plugins. You can check whether Spotlight has found the plugin supplied by this app by typing `mdimport -L` in the Terminal and checking whether `"/Applications/QuickLook Video.app/Contents/Library/Spotlight/Video.mdimporter"` is listed. If it isn't listed, then check whether you have any other copies of the QuickLook Video app lying around (Spotlight doesn't like multiple copies). You may have to log out and back in again.
+* Spotlight can be slow to notice new plugins:
+  - Under **System Settings** → **General** → **Login Items & Extensions** scroll to near the bottom and you should find **QuickLook Video** listed twice. Press the **ⓘ** button next to each in turn and try unchecking and checking this setting: <img src="https://github.com/Marginal/QLVideo/raw/master/img/prefs-spotlight.jpeg" alt="Spotlight extension" width="470"/>
+  - Note: On older versions of macOS you can check by typing `mdimport -L` in the Terminal and checking whether `"/Applications/QuickLook Video.app/Contents/Library/Spotlight/Video.mdimporter"` is listed.
+* If the QuickLook Video Spotlight extension isn't listed, then check whether you have any other copies of the QuickLook Video app lying around (Spotlight doesn't like multiple copies). You may have to log out and back in again.
 * If you see a message in the QuickLook Video app about high CPU and disk usage then Spotlight has found the plugin and the app has asked it to re-index video files. Re-indexing happens in the background so it may take a few minutes before you can see the metadata in Finder.
 * Once Spotlight has found the plugin:
   * You can force it to re-index video files by copying the following, pasting in the Terminal app, and pressing Enter:

@@ -1,11 +1,12 @@
 Acknowledgements
 ----------------
 * Uses the [FFmpeg](https://www.ffmpeg.org/about.html) libraries.
-* Uses [OneSky](http://www.oneskyapp.com/) for translation management. See [here](https://github.com/Marginal/QLVideo/wiki/Translations)  if you'd like to translate QuickLook Video into your language or correct an existing translation.
-* Packaged using [dmgbuild](https://pypi.org/project/dmgbuild/).
+* Uses the [dav1d](https://code.videolan.org/videolan/dav1d) library for AV1 support.
+* Uses the [z.lib](https://github.com/sekrit-twc/zimg) library for colorspace conversion.
+* Packaged using [dmgbuild](https://dmgbuild.readthedocs.io/en/latest/).
 
 License
 -------
-Copyright © 2014-2022 Jonathan Harris.
+Copyright © 2014-2026 Jonathan Harris.
 
 Licensed under the [GNU Public License (GPL)](http://www.gnu.org/licenses/gpl-2.0.html) version 2 or later.
