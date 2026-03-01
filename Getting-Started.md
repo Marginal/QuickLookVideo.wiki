@@ -8,7 +8,7 @@ Installation
 *  Download the `.dmg` file of the [latest release](https://github.com/Marginal/QLVideo/releases/latest) (requires macOS 14 "Sonoma" or later).
 * Older versions:
   - macOS 12 "Monterey" and later on a late-2013 or newer Mac:
-      Download the `.dmg` file of [Release 2.22](https://github.com/Marginal/QLVideo/releases/tag/rel-222).
+      Download the `.dmg` file of [Release 2.23](https://github.com/Marginal/QLVideo/releases/tag/rel-223).
   - macOS 10.13 "High Sierra" - macOS 12 "Monterey":
       Download the `.dmg` file of [Release 1.991](https://github.com/Marginal/QLVideo/releases/tag/rel-1991).
 * Open it.
