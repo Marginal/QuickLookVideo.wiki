@@ -23,7 +23,7 @@ Finder doesn't show metadata for "non-native" video files
 * If you see a message in the QuickLook Video app about high CPU and disk usage then Spotlight has found the plugin and the app has asked it to re-index video files. Re-indexing happens in the background so it may take a few minutes before you can see the metadata in Finder.
 * Once Spotlight has found the plugin:
   * You can force it to re-index video files by copying the following, pasting in the Terminal app, and pressing Enter:<br>
-    `mdimport -r "/Applications/QuickLook Video.app/Contents/Library/Spotlight/Video.mdimporter"`
+    `mdimport -r "/Applications/QuickLook Video.app/Contents/Library/Spotlight/QLVideo Metadata.mdimporter"`
   * Alternatively, you can force Spotlight to re-index all the files in a folder with `mdimport -i /path/to/folder`
 
 "QuickLook Video requires a late-2013 Mac or newer, with AVX2 support"
