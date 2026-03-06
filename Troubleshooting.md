@@ -11,7 +11,7 @@ Finder doesn't show thumbnails and/or previews for any "non-native" video files
 
 Finder doesn't show thumbnails or previews for some "native" video files
 ---------------------------------------------------------------------------
-* Unfortunately macOS doesn't allow this app to handle displaying thumbnails or previews of "native" file types, including: `.dv`, `.m4v`, `.mov`, `.mp2`, `.mp4`, `.mts`, `.ts`, `.vob`.
+* Unfortunately macOS doesn't allow this app to handle displaying thumbnails or previews of "native" file types, including: `.dv`, `.m4v`, `.mp2`, `.mp4`, `.mts`, `.ts`, `.vob`.
 
 Finder doesn't show metadata for "non-native" video files
 ---------------------------------------------------------
