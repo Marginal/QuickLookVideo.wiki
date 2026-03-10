@@ -14,7 +14,3 @@ Older versions of QuickLook Video were installed and uninstalled in a different 
 rm -rf ~/Library/Application\ Support/QLVideo ~/Library/QuickLook/Video.qlgenerator ~/Library/Spotlight/Video.mdimporter
 sudo rm -rf /Library/Application\ Support/QLVideo /Library/QuickLook/Video.qlgenerator /Library/Spotlight/Video.mdimporter
 ```
-Alternatively, if you installed using [Homebrew](http://brew.sh/), uninstall with:
-   ```
-   brew remove --cask qlvideo
-   ```
