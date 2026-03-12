@@ -1,3 +1,11 @@
+[![Crowdin](https://badges.crowdin.net/quicklook-video/localized.svg)](https://crowdin.com/project/quicklook-video)
+
+If you'd like to correct an existing translation please [sign up](https://crowdin.com/project/quicklook-video/invite?h=c0a912a056cf1ac08202a90db33f2f6e2712874) to the [Crowdin project](https://crowdin.com/project/quicklook-video) and start editing. The maintainer will be notified of your changes and will include them in the next release.
+
+If you'd like to translate QuickLook Video into your language please [sign
+up](https://crowdin.com/project/quicklook-video/invite?h=c0a912a056cf1ac08202a90db33f2f6e2712874) to
+the [Crowdin project](https://crowdin.com/project/quicklook-video) and comment on [Issue #174](https://github.com/Marginal/QuickLookVideo/issues/174).
+
 Thanks to:
 * [caly8464](https://github.com/caly8464) for Catalan
 * [zmwangx](https://github.com/zmwangx) and [wongzigii](https://github.com/wongzigii) for Chinese (Simplified)
