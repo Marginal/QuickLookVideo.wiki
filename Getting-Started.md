@@ -13,7 +13,7 @@
 Alternatively, if you have [Homebrew](http://brew.sh/) installed:
 * Install with:
    ```
-   brew install --cask qlvideo
+   brew install --cask quicklook-video
    ```
 * Run the **QuickLook Video** app in your **Applications** folder.
 
