@@ -28,11 +28,22 @@ If Finder doesn't show thumbnails or previews for *some* "non-native" video file
 * This app adds support to macOS AVFoundation for a wide range of file formats and codecs, but
   AVFoundation cannot be made to support all formats, codecs and codec profiles.
 
+### .mp4, .m4v and other "native" video files
+
 If Finder doesn't show thumbnails or previews for some "native" video files:
 
-* macOS doesn't allow this app to handle displaying thumbnails or previews of "native" file types,
-  including `.mp4`, `.m4v`, some `.avi`, `.dv`, some `.mov`, `.mp2`, `.mts`, `.ts`, `.vob`. If macOS
-  can't display them then unfortunately this app can't help.
+* macOS AVFoundation doesn't allow this app to handle displaying thumbnails or previews of any ISO
+  `.mp4`, `.m4v`, `.dv`, `.mp2`, `.mts`, `.ts`, `.vob` files and some `.avi` and `.mov` files.
+
+* AVFoundation is picky about how video streams are encoded in ISO files - it requires that the "sample
+  descriptions" used for decoding are present in the file header rather than embedded in the
+  video bitstream. If **Get Info** shows the codec type as "H.264 (Parameter Sets in Bitstream)" or
+  "HEVC (Parameter Sets in Bitstream)" then AVFoundation won't support the file. You *may* be able
+  to remux the file into a format that AVFoundation will play with:
+    * H.264: `"/Applications/QuickLook Video.app/Contents/MacOS/ffmpeg" -i infile.mp4 -map 0 -c copy -tag:v avc1 outfile.mp4`
+    * HEVC: `"/Applications/QuickLook Video.app/Contents/MacOS/ffmpeg" -i infile.mp4 -map 0 -c copy -tag:v hvc1 outfile.mp4`
+
+* Ultimately, if macOS can't display them then unfortunately this app can't help.
 
 ## Cover Art
 
