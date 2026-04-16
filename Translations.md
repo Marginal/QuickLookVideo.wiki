@@ -15,7 +15,7 @@ Thanks to:
 * [vgerak](https://github.com/vgerak) for Greek
 * [janosorcsik](https://github.com/janosorcsik) for Hungarian
 * [toh4649](https://github.com/toh4649) for Japanese
-* [JJKylee](https://github.com/JJKylee) for Korean
+* [jinbong](https://github.com/jinbong) and [JJKylee](https://github.com/JJKylee) for Korean
 * [enjikaka](https://github.com/enjikaka) for Norwegian (Bokmål)
 * [insidegui](https://github.com/insidegui) for Portuguese (Brazil)
 * [tpvasconcelos](https://github.com/tpvasconcelos) for Portuguese (Portugal)
