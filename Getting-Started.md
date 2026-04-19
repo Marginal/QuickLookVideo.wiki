@@ -42,12 +42,12 @@ Please check that the new video file plays well before deleting the original.
 
 If the video file doesn't have cover art, the thumbnail shows a snapshot taken from the video.
 
-* For thumbnails supplied by this app you can adjust the **Snapshot** setting to change the
-  approximate moment in the video at which a snapshot is taken. Press the **Refresh** button to
-  generate thumbnails with the new setting. Irrespective of this setting, the snapshot will never be
-  taken more than half way through the video. You will need to relaunch Finder or log out and back
-  in again for Finder to start displaying thumbnails with the snapshot taken at the new time.
-* For `.mp4` and `.m4v` files macOS always takes the snapshot at 10 seconds into the video.
+* For thumbnails supplied by this app the snapshot is taken approximately a quarter of the way into
+  the video.
+* For `.mov`, `.mp4` and `.m4v` files macOS always takes the snapshot at 10 seconds into the video.
+
+Press the **Refresh** button to generate thumbnails. You may need to relaunch Finder or log out and
+back in again for Finder to start displaying the thumbnails.
 
 ## Previews
 
