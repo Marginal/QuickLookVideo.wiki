@@ -93,6 +93,10 @@ If Finder doesn't show metadata for "non-native" video files:
 
 In both cases unfortunately you'll have to be patient until Quick Look and Spotlight settle down.
 
+Occasionally the AudiovisualThumbnailExtension process holds on to a handle to a file that it has
+tried to thumbnail. If you can't unmount a volume after a couple of minutes, you will have to
+**Force Unmount** the volume (or kill the AudiovisualThumbnailExtension process).
+
 ### Thumbnails
 
 If Finder can't store its thumbnail cache on an external volume it will regenerate thumbnails every
