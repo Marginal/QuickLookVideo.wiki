@@ -19,6 +19,6 @@ Thanks to:
 * [enjikaka](https://github.com/enjikaka) for Norwegian (Bokmål)
 * [insidegui](https://github.com/insidegui) for Portuguese (Brazil)
 * [tpvasconcelos](https://github.com/tpvasconcelos) for Portuguese (Portugal)
-* [solo-s](https://github.com/solo-s) for Russian
+* [RozenPS](https://github.com/RozenPS) and [solo-s](https://github.com/solo-s) for Russian
 * [iiiGerardoiii](https://github.com/iiiGerardoiii) for Spanish
 * [christopheranderton](https://github.com/christopheranderton) for Swedish
