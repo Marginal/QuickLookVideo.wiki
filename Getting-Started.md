@@ -1,6 +1,6 @@
 # Installation
 
-* Download the `.dmg` file of the [latest release](https://github.com/Marginal/QLVideo/releases/latest) (requires macOS 15 "Sequoia" or later).
+* Download the `.dmg` file of the [latest release](https://github.com/Marginal/QLVideo/releases/latest) (requires macOS 26 "Tahoe" or later).
 * Older versions:
   - macOS 12 "Monterey" and later on a late-2013 or newer Mac:
       Download the `.dmg` file of [Release 2.24](https://github.com/Marginal/QLVideo/releases/tag/rel-224).
