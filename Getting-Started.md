@@ -1,6 +1,8 @@
 # Installation
 
-* Download the `.dmg` file of the [latest release](https://github.com/Marginal/QLVideo/releases/latest) (requires macOS 26 "Tahoe" or later).
+* <a href="https://apps.apple.com/us/app/quicklook-video/id6759566961"><img
+src="https://github.com/Marginal/QLVideo/raw/master/img/appstore.svg" alt="Download on the Mac App
+Store" width="90"/></a> or download the `.dmg` file of the [latest release](https://github.com/Marginal/QLVideo/releases/latest) (requires macOS 26 "Tahoe" or later).
 * Older versions:
   - macOS 12 "Monterey" and later on a late-2013 or newer Mac:
       Download the `.dmg` file of [Release 2.24](https://github.com/Marginal/QLVideo/releases/tag/rel-224).

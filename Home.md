@@ -1,9 +1,11 @@
 # QuickLook Video
 
-## Welcome
+<a href="https://apps.apple.com/us/app/quicklook-video/id6759566961">
+  <img src="https://github.com/Marginal/QLVideo/raw/master/img/appstore.svg" alt="Download on the Mac App Store"/>
+</a>
 
-This app allows macOS Finder to display thumbnails, previews, Quick Look previews, and metadata for
-most types of audio and video files.
+Finder Thumbnails, Quick Look previews, Get Info metadata and previews for most types of audio and
+video files.
 
 AVFoundation, Quick Look and Spotlight understand a limited number of media files - mostly only MPEG
 audio and video codecs within ISO file formats. This app adds support for wide range of other codecs
