@@ -15,7 +15,7 @@ If Finder doesn't show thumbnails and/or previews for *any* "non-native" video f
 * Under **System Settings** → **General** → **Login Items & Extensions** find **QuickLook Video**
   near the bottom. Press the **ⓘ** button next to it and uncheck and re-check the "Media Extensions"
   settings:<br>
-  <img src="https://github.com/Marginal/QLVideo/raw/master/img/prefs.jpeg" alt="Extension Settings" width="310"/>
+  <img src="https://github.com/Marginal/QLVideo/raw/master/img/prefs-media-light.jpeg" alt="Media Extension settings" width="310"/>
   - On older versions of macOS the settings are **Video previews** and **Video thumbnails** under
     **System Settings** → **Privacy & Security** (scroll to the bottom) → **Extensions** → **Quick
     Look**.
@@ -66,7 +66,7 @@ If Finder doesn't show metadata for "non-native" video files:
 * Spotlight can be slow to notice new plugins. Under **System Settings** → **General** → **Login
   Items & Extensions** find **QuickLook Video** near the bottom. Press the **ⓘ** button next to it
   and uncheck and re-check the "Spotlight" setting:<br>
-  <img src="https://github.com/Marginal/QLVideo/raw/master/img/prefs.jpeg" alt="Extension Settings" width="310"/>
+  <img src="https://github.com/Marginal/QLVideo/raw/master/img/prefs-spotlight-light.jpeg" alt="Spotlight Extension settings" width="310"/>
     - On older versions of macOS you can check by typing `mdimport -L` in the Terminal and checking
       whether `"/Applications/QuickLook Video.app/Contents/Library/Spotlight/QLVideo
       Metadata.mdimporter"` is listed.

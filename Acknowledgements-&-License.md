@@ -1,5 +1,6 @@
 Acknowledgements
 ----------------
+* Thanks to [Alberto Licea](https://github.com/albertolicea00) for the app icon.
 * Uses the [FFmpeg](https://www.ffmpeg.org/about.html) libraries.
 * Uses the [dav1d](https://code.videolan.org/videolan/dav1d) library for AV1 support.
 * Uses the [z.lib](https://github.com/sekrit-twc/zimg) library for colorspace conversion.
