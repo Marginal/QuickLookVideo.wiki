@@ -51,12 +51,6 @@ If the video file doesn't have cover art, the thumbnail shows a snapshot taken f
 Press the **Refresh** button to generate thumbnails. You may need to relaunch Finder or log out and
 back in again for Finder to start displaying the thumbnails.
 
-## Previews
-
-Previews in Finder's Get Info and Inspector windows and Column and Gallery views are shown starting
-at the beginning of the video. Lots of movies start with a black screen, so for these files
-unfortunately that's all you'll see until you start playing the preview.
-
 ## Quick Look
 In Finder, use the Space bar or **File** → **Quick Look** to preview audio and video files.
 
@@ -65,9 +59,21 @@ use a dedicated media player app e.g. [VLC](http://www.videolan.org/vlc/) or
 [IINA](https://iina.io). Some files can also be opened in Quicktime Player, but these features
 aren't supported in Quicktime Player either.
 
+## Contact Sheet
+In Finder, select a video file and choose **Finder** → **Services** → **View Contact Sheet**.
+
+You can create a keyboard shortcut for this under **Finder** → **Services** → **Services Settings**
+→ **Files and Folders**.
+
+## Previews
+
+Previews in Finder's **File** → **Get Info** window and in Column and Gallery views are shown starting
+at the beginning of the video. Lots of movies start with a black screen, so for these files
+unfortunately that's all you'll see until you start playing the preview.
+
 ## Metadata
-In Finder, the **File** → **Get Info** dialog shows dimensions, durations, codecs etc for non-native
+Finder's **File** → **Get Info** window shows dimensions, durations, codecs etc for non-native
 media as for natively-supported media.
 
-It will take Spotlight a few minutes to generate this info. During this time you may experience
-higher than normal CPU and disk usage.
+After installing this app it will take Spotlight a few minutes to index media metadata. During this
+time you may experience higher than normal CPU and disk usage.
