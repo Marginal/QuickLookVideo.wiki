@@ -22,3 +22,4 @@ Thanks to:
 * [RozenPS](https://github.com/RozenPS) and [solo-s](https://github.com/solo-s) for Russian
 * [iiiGerardoiii](https://github.com/iiiGerardoiii) for Spanish
 * [christopheranderton](https://github.com/christopheranderton) for Swedish
+* [Hüseyin Bal](https://github.com/huseyinbal05) for Turkish
