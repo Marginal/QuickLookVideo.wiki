@@ -56,13 +56,13 @@ If Finder doesn't show thumbnails or previews for some "native" `.mp4` or `.m4v`
 
 If Finder doesn't show metadata for "non-native" video files:
 
-* If the problematic files reside on an external or remote volume check that you have write access
-  to the volume - see [Change permissions for files, folders or disks on
-  Mac](https://support.apple.com/guide/mac-help/mchlp1203/mac) - and that you don't have a hidden
-  file named `.metadata_never_index` at the root of the volume.
+* If the problematic files reside on an external or remote volume:
+    - Check that you have write access to the volume - see [Change permissions for files, folders or disks on Mac](https://support.apple.com/guide/mac-help/mchlp1203/mac).
+    - Check that the volume has Spotlight indexing enabled - in the Terminal app type `mdutil -as`.
+      You can enable indexing with `mdutil -i on /Volumes/volume_name`.
+    - Check that you don't have a hidden file named `.metadata_never_index` at the root of the volume.
 * Ensure that you haven't prevented Spotlight from indexing the folder or volume containing the
-  files - see [Prevent Spotlight searches in specific folders or
-  disks](https://support.apple.com/en-gb/guide/mac-help/mchl1bb43b84/mac).
+  files - see [Prevent Spotlight searches in specific folders or disks](https://support.apple.com/en-gb/guide/mac-help/mchl1bb43b84/mac).
 * Spotlight can be slow to notice new plugins. Under **System Settings** → **General** → **Login
   Items & Extensions** find **QuickLook Video** near the bottom. Press the **ⓘ** button next to it
   and uncheck and re-check the "Spotlight" setting:<br>
